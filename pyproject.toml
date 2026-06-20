@@ -1,0 +1,16 @@
+[project]
+name = "code-llm-zoomcamp-26"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.109.1",
+    "gitsource>=0.0.5",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "minsearch>=0.1.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "toyaikit>=0.0.11",
+]
